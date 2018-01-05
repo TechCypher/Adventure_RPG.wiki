@@ -1,6 +1,23 @@
 # Changelog
 
-## 03/01/18
+## 05/01/18 - New Area & Bug fixes
+### Fixes
+- Changed Camera clear flag option to don't clear in an attempt to stop map tearing
+- Fixed player speed
+- Player now shows on main camera
+
+### Added
+- Coordinate update script for the minimap coordinates
+- New Area
+
+### Removed
+- Camera Control Class - no longer need because both cameras are child of the main player
+
+### Need To Fix
+- Pause Menu
+- Make boundaries so that the map doesn't mess up - the map currently tears
+
+## 03/01/18 - Set up game
 ### Added
 - Box collider to player so it can collide with map objects
 - Added prefabs for the UI system
@@ -20,4 +37,4 @@ camera
 - Make new areas and create a script to move between them
 
 ## 01/01/18
-Cloned new project because old version scripts coruppted
+Cloned new project because old version scripts corrupted
