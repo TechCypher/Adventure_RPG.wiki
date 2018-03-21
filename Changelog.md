@@ -1,5 +1,37 @@
 # Changelog
 
+##21/03/18 - Major Update
+### Fixes
+- UI now scales to screen correctly
+- Map does not tear as often
+- Coordinates now update when the player is moving
+- Fixed issue when moving between areas and the player is destroyed and then created again - all of the areas are in the same scene now
+-  Fixed a bug where the player can get stuck on random objects and connot move. Fixed by changing the hitbox on the player. If the bug is recreated, the user can use a predefined keybinds to move the player to a default location or load the last save game state.
+- Fixed a bug where the shop would keep loading when the player exits because the trigger is still active as the player hasn't moved outside of the area
+
+### Added
+- NPC's
+- Extra Areas
+- Triggers and keybindings to move between areas
+- Ability to save and load the game
+- New scripts to move between areas, controlling NPC's and managing the UI system
+- Keybindings for saving and loading the game
+- Shop (WIP)
+
+## Need to fix
+- The NPC's can easily move the player around the map
+- The NPC's can move off the edge of the map because they are not colliding with the map bounds
+
+## Things to add in next versions
+- Dialogue and quest systems
+- Health and XP
+- Inventory
+- Music
+- Skills
+- Shop and currency
+- More settings and ability to add or edit keybindings
+- Enemies and attacking mechanisms
+
 ## 05/01/18 - New Area & Bug fixes
 ### Fixes
 - Changed Camera clear flag option to don't clear in an attempt to stop map tearing
@@ -16,6 +48,7 @@
 ### Need To Fix
 - Pause Menu
 - Make boundaries so that the map doesn't mess up - the map currently tears
+
 
 ## 03/01/18 - Set up game
 ### Added
