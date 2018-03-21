@@ -18,11 +18,11 @@
 - Keybindings for saving and loading the game
 - Shop (WIP)
 
-## Need to fix
+### Need to fix
 - The NPC's can easily move the player around the map
 - The NPC's can move off the edge of the map because they are not colliding with the map bounds
 
-## Things to add in next versions
+### Things to add in next versions
 - Dialogue and quest systems
 - Health and XP
 - Inventory
