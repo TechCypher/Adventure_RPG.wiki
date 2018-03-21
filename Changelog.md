@@ -1,6 +1,6 @@
 # Changelog
 
-##21/03/18 - Major Update
+## 21/03/18 - Major Update
 ### Fixes
 - UI now scales to screen correctly
 - Map does not tear as often
